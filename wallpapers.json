@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-19T20:38:50Z",
+  "totalWallpapers": 20,
+  "categories": [
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "count": 4
+    },
+    {
+      "id": "art",
+      "name": "Art",
+      "count": 3
+    },
+    {
+      "id": "dark",
+      "name": "Dark",
+      "count": 3
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "count": 2
+    },
+    {
+      "id": "mountains",
+      "name": "Mountains",
+      "count": 2
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "count": 2
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "count": 2
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "count": 1
+    },
+    {
+      "id": "landscape",
+      "name": "Landscape",
+      "count": 1
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "abstract_001",
+      "name": "Copper Curves",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_001.webp",
+      "width": 640,
+      "height": 1390,
+      "format": "webp"
+    },
+    {
+      "id": "abstract_002",
+      "name": "Black Red Orbit",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_002.webp",
+      "width": 736,
+      "height": 1308,
+      "format": "webp"
+    },
+    {
+      "id": "abstract_003",
+      "name": "Metallic Waves",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_003.webp",
+      "width": 736,
+      "height": 1636,
+      "format": "webp"
+    },
+    {
+      "id": "abstract_004",
+      "name": "Layered Blue Panels",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_004.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_004.webp",
+      "width": 736,
+      "height": 1591,
+      "format": "webp"
+    },
+    {
+      "id": "anime_001",
+      "name": "Autumn Forest Warrior",
+      "category": "anime",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/anime_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/anime_001.webp",
+      "width": 736,
+      "height": 1312,
+      "format": "webp"
+    },
+    {
+      "id": "art_001",
+      "name": "Samurai in Flames",
+      "category": "art",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/art_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/art_001.webp",
+      "width": 736,
+      "height": 1308,
+      "format": "webp"
+    },
+    {
+      "id": "art_002",
+      "name": "Clover Sketch",
+      "category": "art",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/art_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/art_002.webp",
+      "width": 736,
+      "height": 1311,
+      "format": "webp"
+    },
+    {
+      "id": "art_003",
+      "name": "Red Spider Grunge",
+      "category": "art",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/art_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/art_003.webp",
+      "width": 736,
+      "height": 1308,
+      "format": "webp"
+    },
+    {
+      "id": "dark_001",
+      "name": "Clouds on Black",
+      "category": "dark",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/dark_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/dark_001.webp",
+      "width": 736,
+      "height": 1631,
+      "format": "webp"
+    },
+    {
+      "id": "dark_002",
+      "name": "Dark Red Leaves",
+      "category": "dark",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/dark_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/dark_002.webp",
+      "width": 736,
+      "height": 1596,
+      "format": "webp"
+    },
+    {
+      "id": "dark_003",
+      "name": "Charcoal Leaf Pattern",
+      "category": "dark",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/dark_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/dark_003.webp",
+      "width": 736,
+      "height": 1617,
+      "format": "webp"
+    },
+    {
+      "id": "landscape_001",
+      "name": "Red Sun Hill",
+      "category": "landscape",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/landscape_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/landscape_001.webp",
+      "width": 736,
+      "height": 1565,
+      "format": "webp"
+    },
+    {
+      "id": "minimal_001",
+      "name": "Desert Sun Minimal",
+      "category": "minimal",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/minimal_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/minimal_001.webp",
+      "width": 736,
+      "height": 1596,
+      "format": "webp"
+    },
+    {
+      "id": "minimal_002",
+      "name": "SABR Typography",
+      "category": "minimal",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/minimal_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/minimal_002.webp",
+      "width": 720,
+      "height": 1280,
+      "format": "webp"
+    },
+    {
+      "id": "mountains_001",
+      "name": "Crimson Valley",
+      "category": "mountains",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/mountains_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/mountains_001.webp",
+      "width": 720,
+      "height": 1500,
+      "format": "webp"
+    },
+    {
+      "id": "mountains_002",
+      "name": "Green Alpine Valley",
+      "category": "mountains",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/mountains_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/mountains_002.webp",
+      "width": 736,
+      "height": 1591,
+      "format": "webp"
+    },
+    {
+      "id": "nature_001",
+      "name": "Forest Coast Aerial",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_001.webp",
+      "width": 736,
+      "height": 1632,
+      "format": "webp"
+    },
+    {
+      "id": "nature_002",
+      "name": "Moonlit Ocean Cliff",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_002.webp",
+      "width": 736,
+      "height": 1634,
+      "format": "webp"
+    },
+    {
+      "id": "space_001",
+      "name": "Golden Crescent Nebula",
+      "category": "space",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/space_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/space_001.webp",
+      "width": 736,
+      "height": 1308,
+      "format": "webp"
+    },
+    {
+      "id": "space_002",
+      "name": "AMOLED Solar System",
+      "category": "space",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/space_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/space_002.webp",
+      "width": 736,
+      "height": 1646,
+      "format": "webp"
+    }
+  ]
+}
