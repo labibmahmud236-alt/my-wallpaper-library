@@ -1,7 +1,7 @@
 # 🖼️ Wallpaper Library
 
-A curated, fully optimized collection of **20 high-resolution mobile wallpapers**
-across **9 categories**, served as fast-loading WebP with jsDelivr CDN delivery.
+A curated, fully optimized collection of **38 high-resolution mobile wallpapers**
+across **13 categories**, served as fast-loading WebP with jsDelivr CDN delivery.
 
 Every wallpaper ships in two versions:
 
@@ -12,24 +12,28 @@ Every wallpaper ships in two versions:
 
 ## 📊 Library Info
 
-- **Total wallpapers:** 20
-- **Total categories:** 9
+- **Total wallpapers:** 38
+- **Total categories:** 13
 - **Image format:** WebP (full + thumbnail)
-- **Last updated:** 2026-12-19T20:38:50Z
+- **Last updated:** 2026-12-20T19:07:55Z
 - **License:** free for personal use
 
 ### Categories
 
 | Category | ID | Count |
 |----------|----|-------|
-| Abstract | `abstract` | 4 |
-| Art | `art` | 3 |
+| Abstract | `abstract` | 6 |
+| Nature | `nature` | 6 |
+| Art | `art` | 5 |
+| Photography | `photography` | 4 |
+| Anime | `anime` | 3 |
 | Dark | `dark` | 3 |
+| Animals | `animals` | 2 |
 | Minimal | `minimal` | 2 |
 | Mountains | `mountains` | 2 |
-| Nature | `nature` | 2 |
 | Space | `space` | 2 |
-| Anime | `anime` | 1 |
+| City | `city` | 1 |
+| Gaming | `gaming` | 1 |
 | Landscape | `landscape` | 1 |
 
 ## 📁 Repository Structure

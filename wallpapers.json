@@ -1,22 +1,42 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-19T20:38:50Z",
-  "totalWallpapers": 20,
+  "lastUpdated": "2026-12-20T19:07:55Z",
+  "totalWallpapers": 38,
   "categories": [
     {
       "id": "abstract",
       "name": "Abstract",
-      "count": 4
+      "count": 6
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "count": 6
     },
     {
       "id": "art",
       "name": "Art",
+      "count": 5
+    },
+    {
+      "id": "photography",
+      "name": "Photography",
+      "count": 4
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
       "count": 3
     },
     {
       "id": "dark",
       "name": "Dark",
       "count": 3
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "count": 2
     },
     {
       "id": "minimal",
@@ -29,18 +49,18 @@
       "count": 2
     },
     {
-      "id": "nature",
-      "name": "Nature",
-      "count": 2
-    },
-    {
       "id": "space",
       "name": "Space",
       "count": 2
     },
     {
-      "id": "anime",
-      "name": "Anime",
+      "id": "city",
+      "name": "City",
+      "count": 1
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
       "count": 1
     },
     {
@@ -91,6 +111,46 @@
       "format": "webp"
     },
     {
+      "id": "abstract_005",
+      "name": "Blue Glass Cubes",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_005.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_005.webp",
+      "width": 942,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "abstract_006",
+      "name": "Colorful Abstract Waves",
+      "category": "abstract",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/abstract_006.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/abstract_006.webp",
+      "width": 924,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "animals_001",
+      "name": "Sleepy Panda Branch",
+      "category": "animals",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/animals_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/animals_001.webp",
+      "width": 955,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "animals_002",
+      "name": "Panda Yellow Hoodie",
+      "category": "animals",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/animals_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/animals_002.webp",
+      "width": 955,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
       "id": "anime_001",
       "name": "Autumn Forest Warrior",
       "category": "anime",
@@ -98,6 +158,26 @@
       "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/anime_001.webp",
       "width": 736,
       "height": 1312,
+      "format": "webp"
+    },
+    {
+      "id": "anime_002",
+      "name": "Anime House and Red Car",
+      "category": "anime",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/anime_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/anime_002.webp",
+      "width": 947,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "anime_003",
+      "name": "Rooftop Sunset City",
+      "category": "anime",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/anime_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/anime_003.webp",
+      "width": 591,
+      "height": 1280,
       "format": "webp"
     },
     {
@@ -131,6 +211,36 @@
       "format": "webp"
     },
     {
+      "id": "art_004",
+      "name": "Samurai with Red Blade",
+      "category": "art",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/art_004.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/art_004.webp",
+      "width": 922,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "art_005",
+      "name": "Skeleton Samurai",
+      "category": "art",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/art_005.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/art_005.webp",
+      "width": 1152,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "city_001",
+      "name": "Rainy City Skyline",
+      "category": "city",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/city_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/city_001.webp",
+      "width": 922,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
       "id": "dark_001",
       "name": "Clouds on Black",
       "category": "dark",
@@ -158,6 +268,16 @@
       "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/dark_003.webp",
       "width": 736,
       "height": 1617,
+      "format": "webp"
+    },
+    {
+      "id": "gaming_001",
+      "name": "Cyber Soldier",
+      "category": "gaming",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/gaming_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/gaming_001.webp",
+      "width": 885,
+      "height": 1920,
       "format": "webp"
     },
     {
@@ -228,6 +348,86 @@
       "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_002.webp",
       "width": 736,
       "height": 1634,
+      "format": "webp"
+    },
+    {
+      "id": "nature_003",
+      "name": "Glowing Forest Tree",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_003.webp",
+      "width": 1024,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "nature_004",
+      "name": "Looking Up Tree Canopy",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_004.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_004.webp",
+      "width": 1024,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "nature_005",
+      "name": "Lotus Leaves Sky",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_005.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_005.webp",
+      "width": 946,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "nature_006",
+      "name": "Red Blossom Moon",
+      "category": "nature",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/nature_006.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/nature_006.webp",
+      "width": 1080,
+      "height": 1922,
+      "format": "webp"
+    },
+    {
+      "id": "photography_001",
+      "name": "Football Header in Rain",
+      "category": "photography",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/photography_001.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/photography_001.webp",
+      "width": 985,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "photography_002",
+      "name": "Football in the Net",
+      "category": "photography",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/photography_002.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/photography_002.webp",
+      "width": 969,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "photography_003",
+      "name": "Rain Window Bokeh",
+      "category": "photography",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/photography_003.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/photography_003.webp",
+      "width": 1024,
+      "height": 2048,
+      "format": "webp"
+    },
+    {
+      "id": "photography_004",
+      "name": "Red Umbrella in Rain",
+      "category": "photography",
+      "thumbnail": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/thumbnails/photography_004.webp",
+      "image": "https://cdn.jsdelivr.net/gh/labibmahmud236-alt/my-wallpaper-library@main/wallpapers/full/photography_004.webp",
+      "width": 963,
+      "height": 2048,
       "format": "webp"
     },
     {
